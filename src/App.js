@@ -269,44 +269,13 @@ function App() {
         reuniones y actividades.
       </p>
 
-      <div style={{
-        background: 'rgba(59, 130, 246, 0.08)',
-        border: '1px solid rgba(59, 130, 246, 0.2)',
-        borderRadius: 'var(--radius-md)',
-        padding: '16px',
-        marginBottom: '20px'
-      }}>
-        <p style={{ 
-          fontSize: '14px', 
-          fontWeight: '600', 
-          marginBottom: '12px',
-          color: 'var(--color-text-100)'
-        }}>
-          💡 ¿Tu organización necesita una app personalizada?
-        </p>
-        <p style={{ 
-          fontSize: '13px', 
-          color: 'var(--color-text-300)',
-          marginBottom: '16px'
-        }}>
-          Desarrollo soluciones web y móviles para iglesias, empresas y organizaciones.
-        </p>
-        
-        <button 
-          className="modal-btn primary"
-          onClick={() => window.open('https://wa.me/51969198897?text=Hola%20José%2C%20vi%20tu%20app%20de%20contador%20de%20asistentes%20y%20me%20gustaría%20conversar%20sobre%20un%20proyecto%20para%20mi%20organización', '_blank')}
-          type="button"
-        >
-          💬 Contactar por WhatsApp
-        </button>
-      </div>
-
+      
       <p style={{ 
         fontSize: '12px', 
         color: 'var(--color-text-500)', 
         textAlign: 'center' 
       }}>
-        Desarrollado por <strong style={{ color: 'var(--color-primary-500)' }}>SoftStudio</strong>
+        Desarrollado por <strong style={{ color: 'var(--color-primary-500)' }}>José Rojas</strong>
       </p>
 
       <button 
@@ -325,14 +294,14 @@ function App() {
         <footer className="footer-cta">
           <div className="footer-cta-text">
             <span>💡</span>
-            <span>¿Tu organización necesita una app así?</span>
+            <span>App open source hecha con React</span>
           </div>
           <button
             className="footer-cta-button"
-            onClick={() => setShowInfoModal(true)}
+            onClick={() => window.open('https://github.com/JoseGuillermoRP/MeetCount', '_blank', 'noopener,noreferrer')}
             type="button"
           >
-            Contáctame →
+            Ver código →
           </button>
         </footer>
 
